@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+<bean id="adrr" class="com.cjc.model.Address">
+<constructor-arg name="areaname" value="411022"></constructor-arg>
+<constructor-arg name="pincode" value="Karvenagar"></constructor-arg>
+<constructor-arg name="cityname" value="Pune"></constructor-arg>
+
+</bean>
+
+<bean id="stu" class="com.cjc.model.Student">
+<constructor-arg name="rollno" value="33"></constructor-arg>
+<constructor-arg name="name" value="Kisan"></constructor-arg>
+<constructor-arg name="adr" ref="adrr"></constructor-arg>
+
+
+</bean>
+
+
+</beans>
